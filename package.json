@@ -1,0 +1,17 @@
+{
+    "dependencies": {
+        "clipboardy": "^4.0.0",
+        "commander": "^14.0.1",
+        "fast-glob": "^3.3.3"
+    },
+    "devDependencies": {
+        "@types/node": "^24.5.2",
+        "typescript": "^5.9.2"
+    },
+    "bin": {
+        "f2j": "./dist/index.js"
+    },
+    "scripts": {
+        "build": "tsc"
+    }
+}

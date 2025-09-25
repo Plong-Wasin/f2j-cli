@@ -1,0 +1,13 @@
+{
+    "compilerOptions": {
+        "target": "ES2020", // ต้องเป็น 2020+ เพื่อรองรับ fs/promises
+        "moduleResolution": "node",
+        "module": "commonjs",
+        "lib": ["ES2020"], // ต้องมี ES2020+
+        "types": ["node"],
+        "outDir": "dist",
+        "rootDir": "src",
+        "strict": true,
+        "esModuleInterop": true
+    }
+}
